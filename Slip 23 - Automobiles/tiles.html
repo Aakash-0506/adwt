@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image tiles and rotation</title>
+<style>
+body { font: 16px Arial; text-align: center; color: #183550 }
+.tiles {
+  height: 180px;
+  background: #e2f5f5 url("leaf.svg") repeat;
+  background-size: 72px 72px;
+}
+img { width: 120px; margin: 28px }
+.cw { animation: turn 5s linear infinite }
+.ccw { animation: turn 5s linear infinite reverse }
+@keyframes turn {
+  from { transform: rotate(0deg) }
+  to   { transform: rotate(360deg) }
+}
+figure { display: inline-block; margin: 0 }
+</style>
+</head>
+<body>
+<h1>Image tiles</h1>
+<div class="tiles" role="img" aria-label="Repeating leaves"></div>
+<figure>
+  <img class="cw" src="leaf.svg" alt="Leaf">
+  <figcaption>Clockwise</figcaption>
+</figure>
+<figure>
+  <img class="ccw" src="leaf.svg" alt="Leaf">
+  <figcaption>Anticlockwise</figcaption>
+</figure>
+</body>
+</html>

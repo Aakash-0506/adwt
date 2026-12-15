@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text effects</title>
+<style>
+body { font: 18px Arial; margin: 8%; background: #f6f9ff }
+h1 {
+  font-size: clamp(36px, 7vw, 86px);
+  color: #185f91;
+  text-shadow: 1px 1px #b7dcfa, 2px 2px #80b4d3,
+               3px 3px #4486af, 4px 4px #254766,
+               6px 7px 6px #8295a6;
+}
+p { width: 240px; border: 1px solid #86a5bc; padding: 12px }
+.short {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wrap { word-wrap: break-word; overflow-wrap: break-word }
+.spaced { letter-spacing: 3px; text-transform: uppercase }
+</style>
+</head>
+<body>
+<h1>Web Technology</h1>
+<h2>Text overflow</h2>
+<p class="short">This sentence is longer than its box.</p>
+<h2>Word wrap</h2>
+<p class="wrap">AdvancedDatabaseAndWebTechnologyPractical</p>
+<p class="spaced">Text effects</p>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project management</title>
+<style>
+body { font: 16px Arial; background: yellow }
+h1 { text-align: center; text-decoration: underline;
+     font-size: 6pt; color: red; background: yellow }
+form { margin: auto; max-width: 480px; padding: 24px;
+       background: #6ef3ef; display: grid; gap: 16px;
+       grid-template-columns: 35% 1fr; align-items: center }
+input, select, textarea, button { padding: 9px; border-radius: 5px }
+button { color: white; border: 0; background: green }
+button[type=reset] { background: royalblue }
+</style>
+</head>
+<body>
+<h1>Project Management</h1>
+<form>
+  <label for="p">Project Name</label>
+  <input id="p" name="project" placeholder="project name" required>
+  <label for="who">Assigned to</label>
+  <select id="who" name="assignee">
+    <option>Er Merry Petision</option><option>Ravi Patil</option>
+  </select>
+  <label for="s">Start Date</label><input id="s" type="date" name="s">
+  <label for="e">End Date</label><input id="e" type="date" name="e">
+  <span>Priority</span>
+  <div>
+    <label><input type="radio" name="priority" value="H">High</label>
+    <label><input type="radio" name="priority" value="A">Average</label>
+    <label><input type="radio" name="priority" value="L">Low</label>
+  </div>
+  <label for="d">Description</label>
+  <textarea id="d" name="description" rows="4"></textarea>
+  <button type="submit">Submit</button>
+  <button type="reset">Clear</button>
+</form>
+</body>
+</html>

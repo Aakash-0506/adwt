@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entry form</title>
+<style>
+form { max-width: 520px; margin: auto; background: lightblue;
+       border: 3px double steelblue; padding: 16px; color: #9c202a;
+       font: bold 16px Georgia }
+h1, p { text-align: center }
+div { display: grid; grid-template-columns: 40% 60%; margin: 16px 0 }
+input, textarea, select { max-width: 92% }
+span { font-weight: normal; color: #192e48 }
+</style>
+</head>
+<body>
+<form method="post">
+<h1>ENTRY FORM</h1>
+<div><label for="n">Enter your Name</label><input id="n" name="n"></div>
+<div><label for="a">Enter your Age</label>
+<input id="a" name="age" type="number" min="1" max="120"></div>
+<div><label for="ad">Enter your Address</label>
+<textarea id="ad" name="address" rows="3"></textarea></div>
+<div>Sex <span>
+<label><input type="radio" name="sex" value="F">Female</label><br>
+<label><input type="radio" name="sex" value="M">Male</label>
+</span></div>
+<div><label for="c">Nationality</label>
+<select id="c" name="country"><option value="">Select a country</option>
+<option>India</option><option>Nepal</option></select></div>
+<div>Languages Known <span>Choose one or more<br>
+<label><input type="checkbox" name="lang" value="C">C</label><br>
+<label><input type="checkbox" name="lang" value="C++">C++</label><br>
+<label><input type="checkbox" name="lang" value="VB">VB</label><br>
+<label><input type="checkbox" name="lang" value="Java">JAVA</label><br>
+<label><input type="checkbox" name="lang" value="ASP">ASP</label><br>
+<label><input type="checkbox" name="lang" value="Other">OTHERS</label>
+</span></div>
+<div><label for="pw">Enter your Password</label>
+<input id="pw" type="password" name="password"></div>
+<p><button type="reset">Reset</button> <button>Submit</button></p>
+</form>
+</body>
+</html>

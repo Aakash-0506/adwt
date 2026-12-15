@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student registration</title>
+<style>
+body { font: 16px Arial; background: #f0f6fa; color: #17344a }
+form { max-width: 390px; margin: 4em auto; padding: 2em;
+       background: white; border-radius: 14px }
+label, input, select { display: block; margin: .55em 0 }
+input, select { padding: .65em; width: 100%; box-sizing: border-box }
+:required { background: #fff3de; border: 2px solid #be5100 }
+:required:valid { border-color: green }
+button { background: #145869; color: white; padding: .75em }
+#done { display: none; color: darkgreen }
+#done:target { display: block }
+</style>
+</head>
+<body>
+<form action="#done" method="get">
+  <h1>Student registration</h1>
+  <p>Fields marked * are required. Enter a valid email address.</p>
+  <label>Full name * <input name="student" required></label>
+  <label>Email * <input type="email" name="email" required></label>
+  <label>Course *
+    <select name="course" required>
+      <option value="">Select a course</option>
+      <option>M.Sc. Computer Science</option>
+      <option>M.Sc. Mathematics</option>
+    </select>
+  </label>
+  <label>Phone <input name="phone" type="tel"></label>
+  <button>Register</button>
+  <p id="done" role="status">Form validated successfully.</p>
+</form>
+</body>
+</html>
